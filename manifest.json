@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Gemini World Map Explorer",
+  "description": "Click countries on a world map and view facts generated with Gemini Flash.",
+  "version": "1.0.0",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Gemini World Map"
+  },
+  "permissions": [],
+  "host_permissions": [
+    "https://raw.githubusercontent.com/*",
+    "https://restcountries.com/*",
+    "https://generativelanguage.googleapis.com/*"
+  ]
+}

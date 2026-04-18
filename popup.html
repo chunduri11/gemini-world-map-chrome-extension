@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gemini World Map</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>Gemini World Map Explorer</h1>
+      <p class="hint">Click a country boundary to load details.</p>
+      <div id="map-wrap">
+        <svg id="world-map" viewBox="0 0 1100 560" aria-label="World Map"></svg>
+      </div>
+      <section id="country-panel">
+        <h2 id="country-name">Select a country</h2>
+        <div id="country-content">
+          <p class="placeholder">Country details will appear here.</p>
+        </div>
+      </section>
+    </main>
+    <script src="popup.js" type="module"></script>
+  </body>
+</html>
